@@ -68,7 +68,7 @@ tools/build.mjs       生成脚本（零依赖，从码探卡库重建这三个�
 | `category` | string | 粗分类：framework / build / http / state / tool / db / time / test |
 | `readCostLevel` | string | `under-30min` / `under-1h` / `under-4h` / `over-4h` |
 | `quadrant` | string | 见上表 |
-| `keyPath` | string | 建议先读的那个文件 |
+| `keyPath` | string | 建议先读的那个文件（**78 条已逐条对仓库 HEAD 验证存在**，2026-12-15） |
 | `card` | string | 逐仓判定卡链接（五条判断都能点回源码行） |
 
 ## 口径（必读）
