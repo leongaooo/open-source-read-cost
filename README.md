@@ -6,7 +6,7 @@
 
 数据可自由引用（CC BY 4.0），署个名就行。**唯一的要求：别把它当质量排名用**——它不是。
 
-**[在线版](https://codedigger.leongao.me/cards/map.html)** · **[逐仓判定卡](https://codedigger.leongao.me/cards/)** · **[现算任意仓库](https://codedigger.leongao.me/appraise/)**
+**[数据集主页](https://codedigger.leongao.me/dataset/)** · **[在线星图](https://codedigger.leongao.me/cards/map.html)** · **[逐仓判定卡](https://codedigger.leongao.me/cards/)** · **[现算任意仓库](https://codedigger.leongao.me/appraise/)**
 
 ---
 
@@ -50,6 +50,9 @@ data/read-cost.json   完整数据集（78 条 + 统计 + 口径）
 data/read-cost.csv    同样的数据，给 Excel / pandas
 chart.svg             上面那张散点图（纯 SVG，无外部依赖）
 tools/build.mjs       生成脚本（零依赖，从码探卡库重建这三个文件）
+tools/fetch-keypath-raw.mjs  入口复核：把 78 条 keyPath 原文缓存下来
+tools/analyze-keypath.mjs    入口复核：离线判壳（re-export 占比 / 纯类型）
+data/keypath-audit.json      复核结果：每条路径的行数、转发占比、判定
 ```
 
 ### 字段
@@ -68,7 +71,8 @@ tools/build.mjs       生成脚本（零依赖，从码探卡库重建这三个�
 | `category` | string | 粗分类：framework / build / http / state / tool / db / time / test |
 | `readCostLevel` | string | `under-30min` / `under-1h` / `under-4h` / `over-4h` |
 | `quadrant` | string | 见上表 |
-| `keyPath` | string | 建议先读的那个文件（**78 条已逐条对仓库 HEAD 验证存在**，2026-12-15） |
+| `keyPath` | string | 建议先读的那个文件（78 条已逐条验证存在，2026-12-15） |
+| `keyPathReview` | object | 只在发现入口指错时出现：`published`（当时发出去的路径）/ `read`（该读的路径）/ `why` / `verifiedAt`。**原值不覆盖**，订正单列 |
 | `card` | string | 逐仓判定卡链接（五条判断都能点回源码行） |
 
 ## 口径（必读）
@@ -84,6 +88,30 @@ tools/build.mjs       生成脚本（零依赖，从码探卡库重建这三个�
 - **超大仓库会被低估。** GitHub 文件树接口对超大仓库会截断（`truncated: true`），这类数字是下限。
 - **「核心」是人判的。** 哪些目录算核心由一组规则决定，每张卡都写了出处路径，你可以逐条反驳。
 - **样本不随机。** 78 个都是主流项目，不代表整个开源生态。
+
+## 入口复核（2026-12-17）
+
+`keyPath` 这个字段最容易出错：路径存在，不代表它里面是实现。
+
+2026-12-17 把 78 条逐条拉下来读了原文（`tools/fetch-keypath-raw.mjs` 缓存、`tools/analyze-keypath.mjs` 判定），按三条判据筛：
+
+1. **纯 re-export 占比** ≥ 60%，且文件不到 80 行 —— 转发壳。例：`TanStack/table` 的 `table-core/src/index.ts` 84 行，100% 是 `export * from`。
+2. **只有类型**：有 `type` / `interface`，没有 `function` / `=>` / `class`。例：`unjs/ofetch` 的 `src/types.ts` 167 行，实现其实在 `src/fetch.ts`。
+3. **文件自己承认**：`mobxjs/mobx` 的 `internal.ts` 开头写着「存在的唯一理由是打包顺序」，91% 的行是 re-export。
+
+结果：**78 条路径全部存在（0 条 404），其中 5 条指向壳或类型文件**，已用 `keyPathReview` 标注：
+
+| 仓库 | published | read |
+| --- | --- | --- |
+| `unjs/ofetch` | `src/types.ts` | `src/fetch.ts` |
+| `axios/axios` | `index.js` | `lib/axios.js` |
+| `mobxjs/mobx` | `packages/mobx/src/internal.ts` | `packages/mobx/src/mobx.ts` |
+| `TanStack/table` | `packages/table-core/src/index.ts` | `packages/table-core/src/core/table/constructTable.ts` |
+| `preactjs/preact` | `src/constants.js` | `src/diff/index.js` |
+
+另有 4 条（`unjs/h3`、`vuejs/pinia`、`statelyai/xstate`、`solidjs/solid`）是包自身的公开入口 `index.ts`：不含实现，但「从公开面开始读」是合理选择，**没改**，只是标成 `barrel-entry` 写进 `data/keypath-audit.json`。
+
+**存在性检查过了，内容没查过，等于没查。** 这次做完，至少这个字段可以拿出去被人顺着点。
 
 ## 复现
 
