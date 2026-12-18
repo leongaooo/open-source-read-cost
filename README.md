@@ -6,6 +6,23 @@
 
 数据可自由引用（CC BY 4.0），署个名就行。**唯一的要求：别把它当质量排名用**——它不是。
 
+<details>
+<summary><b>In English</b></summary>
+
+**How long does it take one person to read the core of a popular open-source repo?**
+
+78 mainstream JS/TS repos, measured as: core lines (tests, docs, build artifacts and `*.d.ts` excluded) ÷ 40 lines per minute. Median **93 minutes**, p90 **322 minutes**. `lukeed/clsx` takes 1 minute; `biomejs/biome` takes 7.5 hours.
+
+Star count is a poor predictor (Spearman 0.40, n=77): lodash has 61k stars and 7.2 hours of reading; nanoid has 27k stars and 6.6 minutes.
+
+- Dataset: this repo (`data/read-cost.json`, `data/read-cost.csv`), CC BY 4.0 — attribution + link required
+- Live checker, free, no signup, runs in the browser: https://codedigger.leongao.me/appraise/
+- Embeddable static charts (SVG, no scripts, no tracking): https://codedigger.leongao.me/embed/
+
+Not a quality ranking. It measures size, maintenance activity and test volume only.
+
+</details>
+
 **[数据集主页](https://codedigger.leongao.me/dataset/)** · **[在线星图](https://codedigger.leongao.me/cards/map.html)** · **[逐仓判定卡](https://codedigger.leongao.me/cards/)** · **[现算任意仓库](https://codedigger.leongao.me/appraise/)**
 
 ---
