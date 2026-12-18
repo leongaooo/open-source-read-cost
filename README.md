@@ -29,6 +29,14 @@ Not a quality ranking. It measures size, maintenance activity and test volume on
 
 ![接手成本星图](chart.svg)
 
+## 口径说明（重要）
+
+「核心行数」= 仓库里承载实现的代码，排除测试、文档、构建产物、`.d.ts`、示例。**多包仓库（react、vue、next 这类 monorepo）取的是主体子树**（判定卡里写的「主体在 X」），所以这类仓库的读数**偏低**，不能当成全仓核心行数。
+
+举例：`facebook/react` 在本数据集里是 17,537 行 / 7.3 小时（react-reconciler 子树）；整仓 `.js/.ts`（去测试、文档、示例、脚本）实测 326,118 行 / 1,478 个文件，体检页现算给的是整仓口径。两个数不矛盾，口径不同。
+
+重算多包仓库的整仓口径是待办，完成前请按上句区分。
+
 ## 一眼看到的事
 
 | | |
