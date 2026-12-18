@@ -1,0 +1,381 @@
+{
+  "generatedAt": "2026-12-18T15:35:55.592Z",
+  "rows": [
+    {
+      "repo": "vitejs/vite",
+      "files": 198,
+      "lines": 57962,
+      "minutes": 1449.1,
+      "subtreeLines": 11017,
+      "ratio": 5.3
+    },
+    {
+      "repo": "BurntSushi/ripgrep",
+      "files": 0,
+      "lines": 0,
+      "minutes": 0,
+      "subtreeLines": 12497,
+      "ratio": 0
+    },
+    {
+      "repo": "vuejs/core",
+      "files": 292,
+      "lines": 66402,
+      "minutes": 1660.1,
+      "subtreeLines": 6531,
+      "ratio": 10.2
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "files": 186,
+      "lines": 43794,
+      "minutes": 1094.9,
+      "subtreeLines": 13107,
+      "ratio": 3.3
+    },
+    {
+      "repo": "colinhacks/zod",
+      "files": 252,
+      "lines": 47623,
+      "minutes": 1190.6,
+      "subtreeLines": 15803,
+      "ratio": 3
+    },
+    {
+      "repo": "postcss/postcss",
+      "files": 29,
+      "lines": 4948,
+      "minutes": 123.7,
+      "subtreeLines": 1851,
+      "ratio": 2.7
+    },
+    {
+      "repo": "preactjs/preact",
+      "files": 83,
+      "lines": 7820,
+      "minutes": 195.5,
+      "subtreeLines": 1643,
+      "ratio": 4.8
+    },
+    {
+      "repo": "socketio/socket.io",
+      "files": 100,
+      "lines": 25599,
+      "minutes": 640,
+      "subtreeLines": 3335,
+      "ratio": 7.7
+    },
+    {
+      "repo": "alpinejs/alpine",
+      "files": 119,
+      "lines": 10270,
+      "minutes": 256.8,
+      "subtreeLines": 1095,
+      "ratio": 9.4
+    },
+    {
+      "repo": "ai/nanoid",
+      "files": 9,
+      "lines": 396,
+      "minutes": 9.9,
+      "subtreeLines": 264,
+      "ratio": 1.5
+    },
+    {
+      "repo": "pmndrs/zustand",
+      "files": 15,
+      "lines": 1750,
+      "minutes": 43.8,
+      "subtreeLines": 1333,
+      "ratio": 1.3
+    },
+    {
+      "repo": "reduxjs/redux-toolkit",
+      "files": 145,
+      "lines": 28604,
+      "minutes": 715.1,
+      "subtreeLines": 5293,
+      "ratio": 5.4
+    },
+    {
+      "repo": "TanStack/query",
+      "files": 523,
+      "lines": 72913,
+      "minutes": 1822.8,
+      "subtreeLines": 4049,
+      "ratio": 18
+    },
+    {
+      "repo": "pmndrs/jotai",
+      "files": 41,
+      "lines": 3758,
+      "minutes": 94,
+      "subtreeLines": 2045,
+      "ratio": 1.8
+    },
+    {
+      "repo": "unjs/h3",
+      "files": 94,
+      "lines": 15418,
+      "minutes": 385.5,
+      "subtreeLines": 2074,
+      "ratio": 7.4
+    },
+    {
+      "repo": "trpc/trpc",
+      "files": 429,
+      "lines": 66011,
+      "minutes": 1650.3,
+      "subtreeLines": 3038,
+      "ratio": 21.7
+    },
+    {
+      "repo": "vuejs/pinia",
+      "files": 51,
+      "lines": 6612,
+      "minutes": 165.3,
+      "subtreeLines": 2282,
+      "ratio": 2.9
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "files": 405,
+      "lines": 73159,
+      "minutes": 1829,
+      "subtreeLines": 6422,
+      "ratio": 11.4
+    },
+    {
+      "repo": "honojs/hono",
+      "files": 233,
+      "lines": 29238,
+      "minutes": 731,
+      "subtreeLines": 2930,
+      "ratio": 10
+    },
+    {
+      "repo": "solidjs/solid",
+      "files": 180,
+      "lines": 102474,
+      "minutes": 2561.9,
+      "subtreeLines": 17078,
+      "ratio": 6
+    },
+    {
+      "repo": "unocss/unocss",
+      "files": 533,
+      "lines": 43022,
+      "minutes": 1075.6,
+      "subtreeLines": 4267,
+      "ratio": 10.1
+    },
+    {
+      "repo": "nuxt/nuxt",
+      "files": 761,
+      "lines": 100490,
+      "minutes": 2512.3,
+      "subtreeLines": 3984,
+      "ratio": 25.2
+    },
+    {
+      "repo": "biomejs/biome",
+      "files": 54,
+      "lines": 25123,
+      "minutes": 628.1,
+      "subtreeLines": 17960,
+      "ratio": 1.4
+    },
+    {
+      "repo": "remix-run/react-router",
+      "files": 377,
+      "lines": 115601,
+      "minutes": 2890,
+      "subtreeLines": 16362,
+      "ratio": 7.1
+    },
+    {
+      "repo": "tailwindlabs/headlessui",
+      "files": 310,
+      "lines": 40179,
+      "minutes": 1004.5,
+      "subtreeLines": 3915,
+      "ratio": 10.3
+    },
+    {
+      "repo": "vuejs/router",
+      "files": 196,
+      "lines": 32535,
+      "minutes": 813.4,
+      "subtreeLines": 4896,
+      "ratio": 6.6
+    },
+    {
+      "repo": "sveltejs/kit",
+      "files": 274,
+      "lines": 47001,
+      "minutes": 1175,
+      "subtreeLines": 6481,
+      "ratio": 7.3
+    },
+    {
+      "repo": "unjs/nitro",
+      "files": 312,
+      "lines": 23969,
+      "minutes": 599.2,
+      "subtreeLines": 2485,
+      "ratio": 9.6
+    },
+    {
+      "repo": "vitest-dev/vitest",
+      "files": 570,
+      "lines": 105762,
+      "minutes": 2644.1,
+      "subtreeLines": 2569,
+      "ratio": 41.2
+    },
+    {
+      "repo": "mobxjs/mobx",
+      "files": 97,
+      "lines": 11407,
+      "minutes": 285.2,
+      "subtreeLines": 1075,
+      "ratio": 10.6
+    },
+    {
+      "repo": "ReactiveX/rxjs",
+      "files": 342,
+      "lines": 23448,
+      "minutes": 586.2,
+      "subtreeLines": 2308,
+      "ratio": 10.2
+    },
+    {
+      "repo": "date-fns/date-fns",
+      "files": 1683,
+      "lines": 105831,
+      "minutes": 2645.8,
+      "subtreeLines": 2191,
+      "ratio": 48.3
+    },
+    {
+      "repo": "nodejs/undici",
+      "files": 129,
+      "lines": 46680,
+      "minutes": 1167,
+      "subtreeLines": 5100,
+      "ratio": 9.2
+    },
+    {
+      "repo": "pmndrs/valtio",
+      "files": 14,
+      "lines": 1622,
+      "minutes": 40.6,
+      "subtreeLines": 1139,
+      "ratio": 1.4
+    },
+    {
+      "repo": "drizzle-team/drizzle-orm",
+      "files": 697,
+      "lines": 268941,
+      "minutes": 6723.5,
+      "subtreeLines": 4617,
+      "ratio": 58.3
+    },
+    {
+      "repo": "vueuse/vueuse",
+      "files": 420,
+      "lines": 31551,
+      "minutes": 788.8,
+      "subtreeLines": 1739,
+      "ratio": 18.1
+    },
+    {
+      "repo": "prisma/prisma",
+      "files": 2583,
+      "lines": 364542,
+      "minutes": 9113.6,
+      "subtreeLines": 9060,
+      "ratio": 40.2
+    },
+    {
+      "repo": "statelyai/xstate",
+      "files": 245,
+      "lines": 82043,
+      "minutes": 2051.1,
+      "subtreeLines": 6289,
+      "ratio": 13
+    },
+    {
+      "repo": "pnpm/pnpm",
+      "files": 105,
+      "lines": 4360,
+      "minutes": 109,
+      "subtreeLines": 4144,
+      "ratio": 1.1
+    },
+    {
+      "repo": "eslint/eslint",
+      "files": 442,
+      "lines": 107963,
+      "minutes": 2699.1,
+      "subtreeLines": 9000,
+      "ratio": 12
+    },
+    {
+      "repo": "mswjs/msw",
+      "files": 110,
+      "lines": 13339,
+      "minutes": 333.5,
+      "subtreeLines": 3710,
+      "ratio": 3.6
+    },
+    {
+      "repo": "facebook/react",
+      "files": 1446,
+      "lines": 323498,
+      "minutes": 8087.5,
+      "subtreeLines": 17537,
+      "ratio": 18.4
+    },
+    {
+      "repo": "withastro/astro",
+      "files": 1078,
+      "lines": 117473,
+      "minutes": 2936.8,
+      "subtreeLines": 6063,
+      "ratio": 19.4
+    },
+    {
+      "repo": "vercel/swr",
+      "files": 44,
+      "lines": 4888,
+      "minutes": 122.2,
+      "subtreeLines": 1972,
+      "ratio": 2.5
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "files": 1810,
+      "lines": 317824,
+      "minutes": 7945.6,
+      "subtreeLines": 4270,
+      "ratio": 74.4
+    },
+    {
+      "repo": "nestjs/nest",
+      "files": 1570,
+      "lines": 100219,
+      "minutes": 2505.5,
+      "subtreeLines": 4613,
+      "ratio": 21.7
+    },
+    {
+      "repo": "TanStack/table",
+      "files": 327,
+      "lines": 44726,
+      "minutes": 1118.2,
+      "subtreeLines": 3601,
+      "ratio": 12.4
+    }
+  ]
+}
