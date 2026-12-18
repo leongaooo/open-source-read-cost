@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "引用这份数据集请用下面的格式（CC BY 4.0，署名 + 链接）。"
+title: "开源仓库接手成本数据集：78 个主流前端仓库的读通时间"
+abstract: >-
+  78 个主流前端/TypeScript 仓库的核心代码行数与读通时间（核心行数 ÷ 40 行/分钟）。
+  中位 92.8 分钟，p90 321.6 分钟；star 与读通时间 Spearman 0.403、log-log Pearson 0.355。
+  只量体量、结构与维护活跃度，不评价代码质量。
+authors:
+  - alias: leongaooo
+    name: "LeonGao"
+date-released: 2026-12-18
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/leongaooo/open-source-read-cost"
+url: "https://codedigger.leongao.me/dataset/"
+keywords:
+  - open source
+  - code reading
+  - onboarding cost
+  - frontend
+  - dataset
